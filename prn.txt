@@ -1,0 +1,8 @@
+# Porn Blocking List by Brandie.co
+# Licence: GPLv3
+# Contact: paul [at] brandie.co
+
+# Basic Address
+0.0.0.0 pornhub.com
+0.0.0.0 pornpics.com
+0.0.0.0 redtube.com
